@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+radar.db
+radar.db-wal
+radar.db-shm
+digest.html
+poll.log
+# config.yaml holds a live Discord webhook token. If you ever put this under
+# version control, move the secret to the RADAR_WEBHOOK_URL env var first.
+
+.env
+.env.*
+!.env.example

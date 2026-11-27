@@ -1,0 +1,203 @@
+boards:
+- source: greenhouse
+  name: Stripe
+  slug: stripe
+- source: greenhouse
+  name: Databricks
+  slug: databricks
+- source: greenhouse
+  name: Figma
+  slug: figma
+- source: ashby
+  name: Notion
+  slug: notion
+- source: greenhouse
+  name: Anthropic
+  slug: anthropic
+- source: ashby
+  name: OpenAI
+  slug: openai
+- source: greenhouse
+  name: Scale AI
+  slug: scaleai
+- source: ashby
+  name: Ramp
+  slug: ramp
+- source: ashby
+  name: Plaid
+  slug: plaid
+- source: greenhouse
+  name: Robinhood
+  slug: robinhood
+- source: greenhouse
+  name: Coinbase
+  slug: coinbase
+- source: greenhouse
+  name: Discord
+  slug: discord
+- source: ashby
+  name: Reddit
+  slug: reddit
+- source: ashby
+  name: Airtable
+  slug: airtable
+- source: greenhouse
+  name: Asana
+  slug: asana
+- source: greenhouse
+  name: Cloudflare
+  slug: cloudflare
+- source: greenhouse
+  name: Datadog
+  slug: datadog
+- source: greenhouse
+  name: Instacart
+  slug: instacart
+- source: greenhouse
+  name: Lyft
+  slug: lyft
+- source: greenhouse
+  name: Pinterest
+  slug: pinterest
+- source: ashby
+  name: Snowflake
+  slug: snowflake
+- source: greenhouse
+  name: Twilio
+  slug: twilio
+- source: greenhouse
+  name: Elastic
+  slug: elastic
+- source: greenhouse
+  name: GitLab
+  slug: gitlab
+- source: greenhouse
+  name: MongoDB
+  slug: mongodb
+- source: greenhouse
+  name: Duolingo
+  slug: duolingo
+- source: smartrecruiters
+  name: Canva
+  slug: canva
+- source: greenhouse
+  name: Roblox
+  slug: roblox
+- source: lever
+  name: Palantir
+  slug: palantir
+- source: ashby
+  name: Nubank
+  slug: nubank
+- source: greenhouse
+  name: Wise
+  slug: wise
+- source: greenhouse
+  name: Monzo
+  slug: monzo
+- source: ashby
+  name: Deliveroo
+  slug: deliveroo
+- source: lever
+  name: Spotify
+  slug: spotify
+- source: greenhouse
+  name: Squarespace
+  slug: squarespace
+- source: ashby
+  name: Vercel
+  slug: vercel
+- source: ashby
+  name: Linear
+  slug: linear
+- source: greenhouse
+  name: Brex
+  slug: brex
+- source: ashby
+  name: Mercury
+  slug: mercury
+- source: greenhouse
+  name: SpaceX
+  slug: spacex
+- source: greenhouse
+  name: Waymo
+  slug: waymo
+- source: greenhouse
+  name: Jane Street
+  slug: janestreet
+- source: greenhouse
+  name: Optiver
+  slug: optiver
+- source: greenhouse
+  name: Jump Trading
+  slug: jumptrading
+- source: greenhouse
+  name: Squarepoint Capital
+  slug: squarepointcapital
+- source: greenhouse
+  name: Man Group
+  slug: mangroup
+- source: greenhouse
+  name: Groww
+  slug: groww
+- source: lever
+  name: CRED
+  slug: cred
+- source: greenhouse
+  name: Postman
+  slug: postman
+- source: lever
+  name: Freshworks
+  slug: freshworks
+- source: smartrecruiters
+  name: Swiggy
+  slug: swiggy
+- source: lever
+  name: Meesho
+  slug: meesho
+- source: greenhouse
+  name: PhonePe
+  slug: phonepe
+- source: greenhouse
+  name: InMobi
+  slug: inmobi
+- source: lever
+  name: Zeta
+  slug: zeta
+- source: ashby
+  name: Navi
+  slug: navi
+- source: greenhouse
+  name: Slice
+  slug: slice
+- source: ashby
+  name: Turing
+  slug: turing
+- source: greenhouse
+  name: Observe.AI
+  slug: observeai
+- source: smartrecruiters
+  name: Whatfix
+  slug: whatfix
+- source: greenhouse
+  name: Tower Research Capital
+  slug: towerresearchcapital
+- source: greenhouse
+  name: Graviton Research Capital
+  slug: gravitonresearchcapital
+- source: greenhouse
+  name: WorldQuant
+  slug: worldquant
+- source: hn
+  name: HN Who Is Hiring
+  months: 2
+# --- Workday tenants (verified 2026-08-26). Cannot be auto-discovered: the API
+# needs tenant + career-site name, which are not derivable from a company name.
+# `search` filters server-side so we do not paginate the whole requisition list.
+- {source: workday, name: NVIDIA,     tenant: nvidia,     wd: 5,  site: NVIDIAExternalCareerSite, search: intern, max: 200}
+- {source: workday, name: Salesforce, tenant: salesforce, wd: 12, site: External_Career_Site,     search: intern, max: 200}
+- {source: workday, name: Adobe,      tenant: adobe,      wd: 5,  site: external_experienced,     search: intern, max: 200}
+- {source: workday, name: PayPal,     tenant: paypal,     wd: 1,  site: jobs,                     search: intern, max: 200}
+- {source: workday, name: Micron,     tenant: micron,     wd: 1,  site: External,                 search: intern, max: 200}
+- {source: workday, name: Mastercard, tenant: mastercard, wd: 1,  site: CorporateCareers,         search: intern, max: 200}
+- {source: workday, name: Autodesk,   tenant: autodesk,   wd: 1,  site: Ext,                      search: intern, max: 200}

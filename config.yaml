@@ -1,0 +1,69 @@
+# ---------------------------------------------------------------------------
+# intern-radar config
+# ---------------------------------------------------------------------------
+db: radar.db
+concurrency: 14
+timeout: 25
+interval_seconds: 600        # `radar watch` cadence. 600s is polite and plenty.
+verbose_errors: true
+
+# Alerting
+desktop_toast: true
+webhook_url: ""              # set via RADAR_WEBHOOK_URL (.env locally, Railway vars in prod)
+discord_user_id: ""          # set via RADAR_DISCORD_USER_ID -- numeric id is what pings
+discord_handle: "_aryaa"     # cosmetic only; Discord does not ping on handles
+ping_min_score: 70           # alert on everything, but only @-ping above this
+digest_hours: 72
+
+# --- matching --------------------------------------------------------------
+search_description: true     # tier-2 match: only on strong "this IS an internship" language
+max_age_days: null           # off. set e.g. 180 to trim the first-run backfill;
+                             # freshness is already handled by score, and a posting
+                             # naming a live cycle ('Summer 2027') is never age-culled
+
+# location_mode: prefer = rank these higher but still show everything (recommended)
+#                filter = hard-exclude anything else
+#                off    = ignore location entirely
+location_mode: prefer
+location_boost: 12
+location_penalty: 8
+
+# A posting with a blank location field is always kept.
+locations:
+  - india
+  - bengaluru
+  - bangalore
+  - hyderabad
+  - pune
+  - mumbai
+  - delhi
+  - gurgaon
+  - noida
+  - chennai
+  - remote
+
+require_keywords: []
+exclude_keywords:
+  - unpaid
+  - commission only
+
+# Added to the score when the text matches. Tune these to your actual profile.
+boost_keywords:
+  quantitative: 10
+  "machine learning": 8
+  research: 6
+  python: 5
+  "systems engineering": 4
+  "time series": 6
+  fintech: 5
+  trading: 8
+
+min_score: 55            # raise toward 70 once the firehose is too wide
+
+# --- you -------------------------------------------------------------------
+# Used to draft referral outreach. Fill this in or the messages read like spam.
+you:
+  name: "Arya Prashanth"
+  school: ""
+  school_linkedin_slug: ""   # from linkedin.com/school/<slug>/
+  one_line: ""               # e.g. "final-year CSE student building a systemic-risk model on NSE data"

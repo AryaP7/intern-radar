@@ -1,0 +1,109 @@
+# One company per line. `radar discover --from-file companies.txt` probes each
+# across every supported ATS and writes the ones that resolve into boards.yaml.
+Stripe
+Databricks
+Figma
+Notion
+Anthropic
+OpenAI
+Scale AI
+Ramp
+Plaid
+Robinhood
+Coinbase
+Discord
+Reddit
+Airtable
+Asana
+Cloudflare
+Datadog
+DoorDash
+Instacart
+Lyft
+Pinterest
+Snowflake
+Twilio
+Elastic
+GitLab
+HashiCorp
+MongoDB
+Grammarly
+Duolingo
+Canva
+Atlassian
+Zoom
+Roblox
+Unity
+Palantir
+Nubank
+Wise
+Revolut
+Monzo
+Deliveroo
+Spotify
+Klarna
+Shopify
+Squarespace
+Vercel
+Linear
+Retool
+Rippling
+Brex
+Mercury
+Anduril
+SpaceX
+Applied Intuition
+Waymo
+Zipline
+Two Sigma
+Jane Street
+Hudson River Trading
+Optiver
+IMC Trading
+Jump Trading
+DRW
+Citadel Securities
+Millennium
+Squarepoint Capital
+Qube Research
+G-Research
+Man Group
+Razorpay
+Zerodha
+Groww
+CRED
+Postman
+Freshworks
+Zoho
+BrowserStack
+Swiggy
+Zepto
+Meesho
+PhonePe
+Dream11
+InMobi
+Sprinklr
+Chargebee
+Hasura
+Zeta
+Juspay
+Setu
+Navi
+Slice
+Jupiter
+Uni Cards
+Turing
+Uniphore
+Observe.AI
+Innovaccer
+Darwinbox
+Whatfix
+MoEngage
+Netcore
+Wingify
+Games24x7
+Tower Research Capital
+Graviton Research Capital
+Quadeye
+AlphaGrep
+WorldQuant
